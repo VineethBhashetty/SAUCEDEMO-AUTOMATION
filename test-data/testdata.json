@@ -1,0 +1,49 @@
+{
+  "users": {
+    "standard_user": {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "role": "standard",
+      "expected": "success"
+    },
+    "locked_user": {
+      "username": "locked_out_user",
+      "password": "secret_sauce",
+      "role": "locked",
+      "expected": "locked_out"
+    },
+    "problem_user": {
+      "username": "problem_user",
+      "password": "secret_sauce",
+      "role": "problem",
+      "expected": "success"
+    },
+    "performance_glitch_user": {
+      "username": "performance_glitch_user",
+      "password": "secret_sauce",
+      "role": "performance",
+      "expected": "success"
+    }
+  },
+  "invalidCredentials": [
+    {
+      "username": "invalid_user",
+      "password": "invalid_pass",
+      "expectedError": "Username and password do not match any user in this service"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Sauce Labs Backpack"
+    },
+    {
+      "id": 2,
+      "name": "Sauce Labs Bike Light"
+    },
+    {
+      "id": 3,
+      "name": "Sauce Labs Bolt T-Shirt"
+    }
+  ]
+}
